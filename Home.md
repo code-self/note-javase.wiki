@@ -1,1 +1,1 @@
-Welcome to the note-javase wiki!
+本项目记录了我学习JavaSE的一些笔记内容，Wiki保存笔记，Code保存代码。
